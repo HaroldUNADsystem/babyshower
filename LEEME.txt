@@ -1,0 +1,10 @@
+INVITACIÓN BABY SHOWER · VERSIÓN ANIMADA · DETALLES DE CORAZÓN
+
+1. Abre index.html para probarla. Toca «Abrir invitación» para iniciar la música (los navegadores móviles normalmente exigen una interacción).
+2. Edita el bloque INVITACION en index.html: nombreBebe, nombreFamilia, lugar, direccion, enlaceMapa y whatsapp (código de país incluido). La fecha ya está configurada: 20 de diciembre de 2026, 2:00 p. m., Colombia.
+3. Publica TODOS los archivos de esta carpeta juntos en un alojamiento estático con HTTPS. Comparte la URL pública, no el archivo local.
+4. Para que WhatsApp y redes muestren la portada, reemplaza content="portada.jpg" en las etiquetas og:image y twitter:image por la URL pública completa de portada.jpg (por ejemplo, https://TU-DOMINIO/portada.jpg). La vista previa depende de WhatsApp y su caché; no se puede garantizar antes de publicar. Si personalizas el nombre del bebé, puedes también actualizar og:title.
+5. El favicon y el icono para pantalla de inicio ya son un osito. En navegadores compatibles, añadir la invitación a la pantalla de inicio permite abrirla en modo independiente. No es posible eliminar la barra de dirección al abrir un enlace normal; el navegador controla su interfaz.
+6. Los botones de mapa y WhatsApp requieren la dirección/enlace y número reales. No se han inventado datos.
+
+7. Los invitados pueden seleccionar un regalito o lluvia de sobres. La selección no es obligatoria para enviar la confirmación. La selección se sincroniza con el formulario de confirmación y se incluye en el mensaje de WhatsApp cuando confirman asistencia. No se registra ningún dato hasta que el invitado envía el mensaje en WhatsApp.
